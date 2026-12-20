@@ -183,22 +183,6 @@ AppWorld experiment, follow the locked, phase-safe
 The runner is implemented, but no external benchmark result is claimed until
 the paid runs and official evaluations are completed.
 
-## Research status
-
-The broad idea “learn and retrieve workflows from memory” is not novel by
-itself. A defensible paper contribution is the combination evaluated here:
-
-1. evidence-constrained continual program synthesis rather than prompt-only
-   memory, with semantic family induction and replay before publication;
-2. empirical, per-step **progressive model shedding** from full reasoning to
-   LLM, SLM, or model-free execution;
-3. risk-controlled promotion, confirmation, abstention, verification,
-   quarantine, and schema-drift handling;
-4. framework-neutral portability across single- and multi-agent runtimes.
-
-That is a hypothesis and an implemented research substrate, not yet a novelty
-claim. A paper still needs strong external baselines, multi-seed experiments,
-failure analysis, and ablations described in `docs/research.md`.
 
 ## License
 
