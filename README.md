@@ -1,6 +1,6 @@
 # Gated Self Learning Flows
 
-SelfLearningFlows is a framework-neutral procedural-memory layer for tool-using
+Gated Self Learning Flows is a framework-neutral procedural-memory layer for tool-using
 agents. It watches verified successful executions, discovers semantically
 equivalent task families, compiles them into replay-validated typed workflows,
 and executes familiar requests with the cheapest safe computation tier.
