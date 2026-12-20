@@ -1,4 +1,4 @@
-# SelfLearningFlows
+# Gated Self Learning Flows
 
 SelfLearningFlows is a framework-neutral procedural-memory layer for tool-using
 agents. It watches verified successful executions, discovers semantically
